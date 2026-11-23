@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2026-11-22",
+  "updated_utc": "2026-11-23",
   "username": "HenriqueMayer",
   "contribution_period": {
-    "from": "2025-11-23",
-    "to": "2026-11-22",
+    "from": "2025-11-24",
+    "to": "2026-11-23",
     "days": 365
   },
   "visible_contributions": 857,
@@ -14,7 +14,7 @@
     "TuxedoFinance"
   ],
   "language_bytes": {
-    "Python": 1213110,
+    "Python": 1353029,
     "TypeScript": 745345,
     "CSS": 26908,
     "C": 13795,
@@ -26,11 +26,6 @@
     "HTML": 576
   },
   "calendar": [
-    {
-      "date": "2025-11-23",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-11-24",
       "count": 0,
@@ -1850,19 +1845,24 @@
       "date": "2026-11-22",
       "count": 0,
       "level": 0
+    },
+    {
+      "date": "2026-11-23",
+      "count": 0,
+      "level": 0
     }
   ],
   "chess": {
     "username": "hrmayer",
-    "fetched_utc": "2026-11-22",
+    "fetched_utc": "2026-11-23",
     "puzzle_rush_best": 30,
-    "rapid_rating": 1203,
+    "rapid_rating": 1173,
     "rapid_last_game": {
       "date": "2026-11-22",
-      "ended_at_utc": "2026-11-22T02:03:52Z",
-      "rating_updated_at_utc": "2026-11-22T02:03:52Z",
+      "ended_at_utc": "2026-11-22T18:18:48Z",
+      "rating_updated_at_utc": "2026-11-22T18:18:48Z",
       "time_control": "600",
-      "url": "https://www.chess.com/game/live/187735444246",
+      "url": "https://www.chess.com/game/live/187784066914",
       "archive": "https://api.chess.com/pub/player/hrmayer/games/2026/11"
     }
   },
